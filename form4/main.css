@@ -1,0 +1,21 @@
+ body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0 auto;
+    width: 30%;
+    background-color: rgb(240, 186, 196);
+ }
+ 
+ .form-field{
+  width: 100%;
+  display:block;
+  margin-top: 100px;
+  border-color: brown;
+  font-size: 50px;
+ }
+ .form-control{
+    font-size: 40px;
+    color: rgb(245, 22, 67);
+ }
+ .brasil{
+   
+ }
